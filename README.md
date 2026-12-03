@@ -99,12 +99,6 @@ Place `diabetes.csv` next to the notebook (or set `PIMA_CSV` to its path), then 
 jupyter notebook ML_Project_Group5.ipynb
 ```
 
-If Plotly charts don't render in classic Jupyter Notebook, uncomment these lines in the setup cell:
-
-```python
-import plotly.io as pio; pio.renderers.default = "notebook"
-```
-
 ## 6. How to use
 
 1. Run all cells from top to bottom (**Kernel → Restart & Run All**).
@@ -121,17 +115,3 @@ import plotly.io as pio; pio.renderers.default = "notebook"
 - The model outputs a statistical estimate from eight measurements, not a diagnosis.
 - Prediction history is kept in memory and is lost when the kernel restarts unless exported.
 - The interface runs inside Jupyter; it is not a standalone web application.
-
-## 8. Project structure
-
-```
-.
-├── ML_Project_Group5.ipynb   # Full project: data, training, dashboard, prediction form
-├── diabetes.csv              # Pima Indians Diabetes Dataset (add this file)
-├── prediction_history.csv    # Created only if you export the history
-└── README.md
-```
-
-## 9. Team
-
-Group 5 – *add member names here*
