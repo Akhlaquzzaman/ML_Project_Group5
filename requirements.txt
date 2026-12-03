@@ -4,3 +4,4 @@ plotly
 ipywidgets
 scikit-learn
 voila
+voila-material
